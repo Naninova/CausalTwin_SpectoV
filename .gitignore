@@ -1,0 +1,48 @@
+
+# Python cache and virtual environments
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend generated files
+node_modules/
+.next/
+out/
+dist/
+
+# Backups and temporary files
+backups/
+*.log
+.cache/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Dataset files and uploads
+*.csv
+*.xlsx
+backend/uploads/
+uploads/
+metropt+3+dataset/
+
+# Runtime process & TypeScript build cache files
+.causaltwin-pids.json
+*.tsbuildinfo
+*.bak
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
